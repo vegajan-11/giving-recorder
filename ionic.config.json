@@ -1,0 +1,7 @@
+{
+  "name": "giving-recorder",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
